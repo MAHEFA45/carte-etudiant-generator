@@ -1,0 +1,217 @@
+/* Fomba fijery ankapobeny */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+/* Firafitra lehibe */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 72rem;
+}
+
+@media (min-width: 1024px) {
+    .main-container {
+        flex-direction: row;
+    }
+    .md\:w-1\/2 {
+        width: 50%;
+    }
+}
+
+.p-8 { padding: 2rem; }
+.space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.5rem; }
+.text-2xl { font-size: 1.5rem; }
+.font-bold { font-weight: 700; }
+.text-center { text-align: center; }
+.text-gray-800 { color: #2d3748; }
+.bg-gray-200 { background-color: #edf2f7; }
+.mb-6 { margin-bottom: 1.5rem; }
+
+/* Fizarana fanovana */
+.form-group {
+    margin-bottom: 1rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #4a5568;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+}
+.upload-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.upload-button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4f46e5;
+    color: white;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.template-button {
+    background-color: #9333ea;
+}
+.hidden { display: none; }
+.file-name-display {
+    color: #718096;
+    font-style: italic;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.preview-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    object-fit: cover;
+    border: 1px solid #e2e8f0;
+}
+.download-button, .reset-button {
+    width: 100%;
+    padding: 1rem;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+.download-button { background-color: #16a34a; }
+.reset-button { background-color: #dc2626; }
+
+/* Karatra ID */
+.id-card {
+    width: 3.375in;
+    height: 2.125in;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    color: white;
+}
+.absolute { position: absolute; }
+.top-0 { top: 0; }
+.left-0 { left: 0; }
+.right-0 { right: 0; }
+.bottom-0 { bottom: 0; }
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.object-cover { object-fit: cover; }
+.z-0 { z-index: 0; }
+.z-10 { z-index: 10; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); }
+
+/* Firafitry ny Karatra */
+.student-info {
+    position: absolute;
+    bottom: 0.5rem;
+    left: 0.5rem;
+    font-size: 0.55rem;
+    line-height: 1.3;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.photo-signature-area {
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.1rem 0.4rem;
+    align-items: center;
+}
+
+.info-grid span:nth-child(odd) {
+    font-weight: 400; /* Mijanona normal ny anarana (e.g., DOB:) */
+}
+.info-grid span:nth-child(even) {
+    font-weight: 700; /* Lasa bold ny valiny (e.g., 12/04/2004) */
+}
+
+#card-name {
+    grid-column: span 2;
+    font-size: 0.65rem;
+    font-weight: 700;
+    word-break: break-word;
+    margin-bottom: 0.1rem; /* Elanelana kely */
+}
+
+.photo-container {
+    width: 75px;
+    height: 75px;
+    border: 2px solid white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+#photo-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.signature-container {
+    height: 25px;
+    width: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#signature-preview {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+.text-xs { font-size: 0.75rem; }
+.text-gray-300 { color: #d1d5db; }
+
+/* Fampandrenesana */
+.notification {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    display: none;
+    font-weight: 500;
+}
+.notification.show { display: block; }
+.notification.error { background-color: #fef2f2; color: #dc2626; }
+.notification.success { background-color: #f0fdf4; color: #16a34a; }
+
