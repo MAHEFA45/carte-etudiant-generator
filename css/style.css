@@ -54,6 +54,11 @@ body {
     padding-top: 3.5rem; /* NAMPIDININA NY TOERANA MISY NY SORATRA REHETRA */
 }
 
+/* Fanitsiana ny toerana misy ny sonia */
+.info-right {
+    /* Esorina ireo fomba fanoratra nanosika ny sonia hidina */
+}
+
 .info-item {
     line-height: 1.1; /* NAHENA NY ELANELANA MISY EO AMIN'NY ANDALANA */
 }
@@ -79,7 +84,7 @@ body {
     background-color: rgba(255, 255, 255, 0.2);
     border-radius: 4px;
     margin-right: 0.1in;
-    margin-top: 0.1in;
+    margin-top: 0.2in; /* Elanelana kely amin'ny tampony */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -91,6 +96,9 @@ body {
 }
 
 /* Signature */
+.signature-area {
+    margin-top: 0.1rem; /* Elanelana kely eo ambonin'ny sonia */
+}
 .signature-area img {
     max-height: 100%;
     width: auto;
